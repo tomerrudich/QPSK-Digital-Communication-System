@@ -14,6 +14,17 @@ The project explores digital modulation, transmission over an Additive White Gau
 - Root Raised Cosine (RRC) filter implementation
 - Symbol upsampling and pulse shaping
 
+## Results
+
+### QPSK Constellation
+![QPSK Constellation](results/qpsk_constellation_snr_10.png)
+
+### Theoretical vs. Practical BER
+![QPSK Constellation](results/qpsk_ber_vs_snr.png)
+
+### Pulse Shaped Signal
+![Pulse Shaped Signal](results/pulse_shaped_qpsk_signal.png)
+
 ## Technologies
 - Python
 - NumPy

@@ -50,7 +50,9 @@ rrc_filter_coeffs = rrc_filter(beta, span, samples_per_symbol)
 # plt.ylabel('Amplitude')
 # plt.title('RRC Filter Response')
 # plt.grid(True)
+# plt.savefig("results/rrc_filter.png")
 # plt.show()
+
 
 # print(rrc_filter_coeffs == rrc_filter_coeffs[::-1])  # Check for symmetry
 # print(np.sum(rrc_filter_coeffs**2))  # Check for unit energy
